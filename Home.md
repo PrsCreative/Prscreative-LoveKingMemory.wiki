@@ -7,6 +7,12 @@ Extension Prscreative-LoveKingMemory พัฒนาขึ้นเพื่อ�
 * modman init
 * modman clone https://github.com/PrsCreative/Prscreative-LoveKingMemory.git
 
+# Install with FTP
+* upload folder "app" to root install of Magento
+
+# Install Local
+* copy folder "app" past to root install of Magneto
+
 # Admin System
 * Login to admin panel
 * Click menu System > Configuration
