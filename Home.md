@@ -10,4 +10,20 @@ Extension Prscreative-LoveKingMemory พัฒนาขึ้นเพื่อ�
 # Admin System
 * Login to admin panel
 * Click menu System > Configuration
-* Focus Section "Prscreative" and Group section "Love King Momory"
+* Focus Section "Prscreative", Group section "Love King Momory"  and focus group "General"
+
+# Setting Extension Basic
+
+## Enable grayscale
+* Controls enable and disable, If enable [1, 0] allow replace grascale all page.
+
+## Grayscale CSS
+* Allow to customize CSS, If not define system include default css from "prscreative/css/prscreative-style.css"
+
+## Enable Ribbons
+* Controls enable and disable, If enable [1, 0] allow display ribbons all page.
+
+## Enable ribbons positions
+* Select position display ribbons
+
+
